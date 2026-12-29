@@ -1,0 +1,6 @@
+powershell -Command "Set-Content -Path .streamlit\config.toml -Value '[theme]
+base = \"light\"
+primaryColor = \"#0f52ba\"
+backgroundColor = \"#f4f6f9\"
+secondaryBackgroundColor = \"#ffffff\"
+textColor = \"#1e293b\"'"
